@@ -49,16 +49,6 @@ export function HeroSection() {
               transform="rotate(38 250 180)"
             />
           </svg>
-          <div className={s.assistant}>
-            <b>
-              <Icon name="spark" className="!size-4" />
-              AIアシスタント
-            </b>
-            <div className={s.query}>
-              知りたいことを、聞いてみる。<span>↗</span>
-            </div>
-            <div className={s.caption}>SEARCH → UNDERSTAND → CREATE</div>
-          </div>
           <div className={s.floating}>
             <div>
               <Icon name="layers" className="mx-auto !size-5" />

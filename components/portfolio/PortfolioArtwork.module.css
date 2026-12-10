@@ -48,43 +48,6 @@
   border: 1px solid #ffffffb0;
   transform: rotate(8deg);
 }
-.assistant {
-  position: absolute;
-  left: 13%;
-  top: 112px;
-  width: min(315px, 84%);
-  padding: 22px;
-  background: linear-gradient(120deg, #fffffff0, #ffffffb0);
-  border: 1px solid white;
-  border-radius: 15px;
-  box-shadow: 0 18px 35px #0000000a;
-  backdrop-filter: blur(10px);
-  z-index: 3;
-  transform: translate(calc(var(--px) * -4px), calc(var(--py) * -4px));
-  transition: transform 0.25s ease-out;
-}
-.assistant b {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-  font-size: 12px;
-}
-.query {
-  margin-top: 18px;
-  border: 1px solid #d8d8d8;
-  border-radius: 7px;
-  padding: 9px 11px;
-  font-size: 10px;
-  color: #777;
-  display: flex;
-  justify-content: space-between;
-}
-.caption {
-  font-size: 9px;
-  color: #707070;
-  letter-spacing: 0.05em;
-  margin-top: 10px;
-}
 .floating {
   position: absolute;
   bottom: 22px;
@@ -332,12 +295,6 @@
     left: 5%;
     top: 5px;
   }
-  .assistant {
-    left: 9%;
-    top: 85px;
-    width: 81%;
-    padding: 18px;
-  }
   .glass {
     width: 155px;
     height: 185px;
@@ -365,8 +322,7 @@
   }
 }
 @media (prefers-reduced-motion: reduce), (pointer: coarse) {
-  .scene,
-  .assistant {
+  .scene {
     transform: none !important;
   }
   .window,
